@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 工具运行时生成
+backups/
+*.log
+
+# 本地工作区数据
+.workbuddy-ai/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
